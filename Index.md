@@ -1,5 +1,3 @@
-# monitorat index
-
 All documentation is maintained in the main repository.
 
 - [installation](https://github.com/brege/monitorat/blob/main/docs/install.md)
